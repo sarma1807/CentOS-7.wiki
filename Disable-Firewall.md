@@ -1,4 +1,4 @@
-[root@CentOS7 ~]# date
+[root@CentOS7 ~]# <b> date </b>
 Sat Mar  5 11:25:24 EST 2016
 
 [root@CentOS7 ~]# cat /etc/centos-release
