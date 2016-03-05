@@ -19,16 +19,16 @@ Linux CentOS7.mydomain 3.10.0-327.10.1.el7.x86_64 #1 SMP Tue Feb 16 17:03:50 UTC
            └─5465 /usr/bin/python -Es /usr/sbin/firewalld --nofork --nopid <br>
 
 <br><br>
-[root@CentOS7 ~]# systemctl stop firewalld
+[root@CentOS7 ~]# <b> systemctl stop firewalld </b> <br>
 <i> --- NO OUTPUT --- </i>
 
 <br>
-[root@CentOS7 ~]# systemctl disable firewalld <br>
+[root@CentOS7 ~]# <b> systemctl disable firewalld </b> <br>
 Removed symlink /etc/systemd/system/basic.target.wants/firewalld.service. <br>
 Removed symlink /etc/systemd/system/dbus-org.fedoraproject.FirewallD1.service. <br>
 
 <br><br>
-[root@CentOS7 ~]# systemctl status firewalld <br>
+[root@CentOS7 ~]# <b> systemctl status firewalld </b> <br>
 ● firewalld.service - firewalld - dynamic firewall daemon <br>
    Loaded: loaded (/usr/lib/systemd/system/firewalld.service; <b><i> disabled </i></b> ; vendor preset: enabled) <br>
    Active: <b><i> inactive (dead) </i></b>
