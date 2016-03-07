@@ -45,7 +45,7 @@ Security-Enhanced Linux (SELinux) will be disabled after a system restart.
 <hr>
 
 [root@CentOS7 ~]#  <b> uptime </b> <br>
- 11:50:43 up 1 min,  2 users,  load average: 2.31, 0.78, 0.28 <br>
+ 11:50:43 <b> up 1 min </b>,  2 users,  load average: 2.31, 0.78, 0.28 <br>
 
 [root@CentOS7 ~]#  <b> sestatus </b> <br>
 SELinux status:                 <b><i> disabled <i></b>
