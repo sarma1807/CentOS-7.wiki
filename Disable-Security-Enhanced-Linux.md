@@ -23,3 +23,19 @@ Max kernel policy version:      28 <br>
 
 <hr>
 
+Modify "/etc/selinux/config" and change "SELINUX=enforcing" to "SELINUX=disabled". <br><br>
+
+[root@CentOS7 ~]#  <b> sed -i 's/SELINUX=enforcing/SELINUX=disabled/g' /etc/selinux/config </b> <br><br>
+
+[root@CentOS7 ~]#  <b> sestatus </b> <br>
+SELinux status:                 enabled <br>
+SELinuxfs mount:                /sys/fs/selinux <br>
+SELinux root directory:         /etc/selinux <br>
+Loaded policy name:             targeted <br>
+Current mode:                   enforcing <br>
+<b> Mode from config file:          <i> disabled </i> </b> <br>
+Policy MLS status:              enabled <br>
+Policy deny_unknown status:     allowed <br>
+Max kernel policy version:      28 <br>
+
+<hr>
