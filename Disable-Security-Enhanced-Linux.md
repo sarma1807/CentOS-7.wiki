@@ -39,3 +39,8 @@ Policy deny_unknown status:     allowed <br>
 Max kernel policy version:      28 <br>
 
 <hr>
+
+Security-Enhanced Linux (SELinux) will be disabled after a system restart.
+
+<hr>
+
