@@ -1,5 +1,4 @@
 <hr>
-[root@CentOS7 ~]# <code> date </code> <br>
 [root@CentOS7 ~]# <b> date </b> <br>
 Sat Mar  5 11:25:24 EST 2016
 
